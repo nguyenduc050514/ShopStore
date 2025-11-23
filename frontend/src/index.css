@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.container {
+   @apply max-w-[1340px] w-full mx-auto;
+}
